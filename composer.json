@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-notification-ds",
   "description": "Design-system screens for symfony-notification: the inbox, the preferences, the page an unsubscribe link opens",
-  "version": "2.0.38",
+  "version": "2.0.39",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -21,7 +21,7 @@
     "wexample/symfony-design-system": ">=56.0.0",
     "wexample/symfony-forms": ">=20.0.0",
     "wexample/symfony-helpers": ">=19.3.0",
-    "wexample/symfony-loader": ">=31.1.0"
+    "wexample/symfony-loader": ">=31.2.0"
   },
   "repositories": [
     {
