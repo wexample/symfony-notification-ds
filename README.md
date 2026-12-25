@@ -1,6 +1,6 @@
 # symfony-notification-ds
 
-Version: 2.0.55
+Version: 3.0.0
 
 Design-system screens for symfony-notification: the inbox, the preferences, the page an unsubscribe link opens
 
